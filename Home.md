@@ -143,7 +143,7 @@ while True:
         break
 ```
 
-# Final code for part 2a:
+# Final code for part 2b:
 
 ```
 import pandas as pd
