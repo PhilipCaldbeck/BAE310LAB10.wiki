@@ -49,6 +49,7 @@ map_display
 ```
 
 Final code for part 2a:
+
 ```
 import pandas as pd
 import matplotlib.pyplot as plt
