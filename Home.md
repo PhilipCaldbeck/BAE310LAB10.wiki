@@ -1,10 +1,11 @@
 # Laboratory 10: Python and AI
 
+Welcome to the BAE305-SP25-Lab8 wiki!
+
 By: Philip Caldbeck
 
 23 April 2025
 
-Welcome to the BAE305-SP25-Lab8 wiki!
 
 # Note on Large Language Model Use:
 
