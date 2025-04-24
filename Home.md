@@ -46,10 +46,10 @@ Lab 10 for BAE 305 guides students through using Python, Pandas, and AI tools to
 
 
 # Assembly Procedure:
-Assembly Procedure for Lab 10 – Python and AI (BAE 305)
+
 This procedure outlines the step-by-step setup and execution of Lab 10. Follow each step carefully to complete the lab, build your app, and prepare your final submission.
 
-1. Prepare Your Environment
+### 1. Prepare Your Environment
 1.1. Ensure your computer has internet access.
 1.2. Sign into your GitHub account (or create one if you don’t have it).
 1.3. Sign up for Streamlit Community Cloud (https://streamlit.io/) using GitHub for easy integration.
