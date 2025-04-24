@@ -24,6 +24,7 @@ By: Philip Caldbeck
 Below you will find the prompts used to generate the code for Part 1:
 
 ## Prompt 1
+
 Goal: Access a CSV in JupyterLab, filter for unique water quality site names, and map their locations.
 
 Model: ChatGPT (GPT-4)
@@ -43,7 +44,7 @@ Goal: Provide all CSV column headers from station.csv for reference in processin
 
 Model: ChatGPT (GPT-4)
 
-## Prompt: 
+Prompt: 
 
 "the names of the headers in the csv file are the following:
 OrganizationIdentifier OrganizationFormalName MonitoringLocationIdentifier MonitoringLocationName MonitoringLocationTypeName MonitoringLocationDescriptionText HUCEightDigitCode DrainageAreaMeasure/MeasureValue DrainageAreaMeasure/MeasureUnitCode ContributingDrainageAreaMeasure/MeasureValue ContributingDrainageAreaMeasure/MeasureUnitCode LatitudeMeasure LongitudeMeasure SourceMapScaleNumeric HorizontalAccuracyMeasure/MeasureValue HorizontalAccuracyMeasure/MeasureUnitCode HorizontalCollectionMethodName HorizontalCoordinateReferenceSystemDatumName VerticalMeasure/MeasureValue VerticalMeasure/MeasureUnitCode VerticalAccuracyMeasure/MeasureValue VerticalAccuracyMeasure/MeasureUnitCode VerticalCollectionMethodName VerticalCoordinateReferenceSystemDatumName CountryCode StateCode CountyCode AquiferName LocalAqfrName FormationTypeText AquiferTypeName ConstructionDateText WellDepthMeasure/MeasureValue WellDepthMeasure/MeasureUnitCode WellHoleDepthMeasure/MeasureValue WellHoleDepthMeasure/MeasureUnitCode ProviderName"
@@ -68,7 +69,7 @@ measured values and the X-axis represents time.
 3. Ask the LLM AI to modify the code such that you can ask for two characteristics at the same
 time."
 
-Prompt 4
+## Prompt 4
 
 Goal: Ask for help understanding why a graph isn't displaying in JupyterLab and how to view it.
 
@@ -78,7 +79,7 @@ Prompt:
 
 "it doesnt do anything, am i missing something? how do i see the graph in jupyter ide?"
 
-Prompt 5
+## Prompt 5
 
 Goal: Provide column headers for narrowresult.csv to help with filtering and plotting based on water quality characteristics.
 
@@ -144,7 +145,9 @@ map_display
 
 Part 2 - What's Trending:
 
-Goal: Understand the structure of the USGS results dataset and begin building a plotting function for it.
+## Prompt 1:
+
+Goal: Understand the results database downloaded from USGS and create a Python function to filter and plot the data for a specific water quality characteristic.
 
 Model: ChatGPT
 
@@ -157,63 +160,196 @@ c. Take note of the headers and the types of information available in the databa
 d. If you are using a cloud service, upload the file to your cloud environment.
 2. Use your preferred LLM AI to generate a Python function that accesses the database, filters for a desired water quality characteristic, and plots the results. Each site should be represented as a separate line with a different color, where the Y-axis represents the measured values and the X-axis represents time.
 
-here are the headers in my .csv:
+## Prompt 2:
 
-OrganizationIdentifier	OrganizationFormalName	ActivityIdentifier	ActivityStartDate	ActivityStartTime/Time	ActivityStartTime/TimeZoneCode	MonitoringLocationIdentifier	ResultIdentifier	DataLoggerLine	ResultDetectionConditionText	MethodSpecificationName	CharacteristicName	ResultSampleFractionText	ResultMeasureValue	ResultMeasure/MeasureUnitCode	MeasureQualifierCode	ResultStatusIdentifier	StatisticalBaseCode	ResultValueTypeName	ResultWeightBasisText	ResultTimeBasisText	ResultTemperatureBasisText	ResultParticleSizeBasisText	PrecisionValue	DataQuality/BiasValue	ConfidenceIntervalValue	UpperConfidenceLimitValue	LowerConfidenceLimitValue	ResultCommentText	USGSPCode	ResultDepthHeightMeasure/MeasureValue	ResultDepthHeightMeasure/MeasureUnitCode	ResultDepthAltitudeReferencePointText	ResultSamplingPointName	BiologicalIntentName	BiologicalIndividualIdentifier	SubjectTaxonomicName	UnidentifiedSpeciesIdentifier	SampleTissueAnatomyName	GroupSummaryCountWeight/MeasureValue	GroupSummaryCountWeight/MeasureUnitCode	CellFormName	CellShapeName	HabitName	VoltismName	TaxonomicPollutionTolerance	TaxonomicPollutionToleranceScaleText	TrophicLevelName	FunctionalFeedingGroupName	TaxonomicDetailsCitation/ResourceTitleName	TaxonomicDetailsCitation/ResourceCreatorName	TaxonomicDetailsCitation/ResourceSubjectText	TaxonomicDetailsCitation/ResourcePublisherName	TaxonomicDetailsCitation/ResourceDate	TaxonomicDetailsCitation/ResourceIdentifier	FrequencyClassInformationUrl	ResultAnalyticalMethod/MethodIdentifier	ResultAnalyticalMethod/MethodIdentifierContext	ResultAnalyticalMethod/MethodName	ResultAnalyticalMethod/MethodUrl	ResultAnalyticalMethod/MethodQualifierTypeName	MethodDescriptionText	LaboratoryName	AnalysisStartDate	AnalysisStartTime/Time	AnalysisStartTime/TimeZoneCode	AnalysisEndDate	AnalysisEndTime/Time	AnalysisEndTime/TimeZoneCode	ResultLaboratoryCommentCode	ResultLaboratoryCommentText	ResultDetectionQuantitationLimitUrl	LaboratoryAccreditationIndicator	LaboratoryAccreditationAuthorityName	TaxonomistAccreditationIndicator	TaxonomistAccreditationAuthorityName	LabSamplePreparationUrl	ProviderName
-my file name is narrowresult.csv
+Goal: Share the headers of the dataset for reference.
 
-i am using Jupyter notebook a Python IDE.
+Model: ChatGPT
+
+Prompt:
+
+Here are the headers in my .csv:
+
+## Prompt 3:
+
+Goal: Ask for a modification of the Python function to handle two characteristics at the same time.
+
+Model: ChatGPT
+
+Prompt:
 
 Ask the LLM AI to modify the code such that you can ask for two characteristics at the same time.
 
-Goal: Automatically adjust the scale based on the type of characteristic being plotted.
+## Prompt 4:
+
+Goal: Modify the code to allow for dynamic characteristic input and repeated graph generation without rewriting the code.
 
 Model: ChatGPT
 
-Prompt: 
+Prompt:
 
-I'm still getting this error for pH, can we adjust this value based upon the scale of what I type in?
+I want to adjust the code so that I can input the characteristic I'm interested in, plot it on a graph, and have the ability to input new characteristics without rewriting the code each time.
 
-Goal: Resolve an error involving the steps argument in MaxNLocator for pH.
+## Prompt 5:
 
-Model: ChatGPT
-
-
-Prompt: 
-
-It pasted the graph, but I still got this error.
-
-Goal: Avoid label overlap without fixing the step size to a specific value like 0.1.
+Goal: Request a loop that will continuously prompt for a characteristic, plot the graph, and allow for new input.
 
 Model: ChatGPT
 
-Prompt: 
+Prompt:
 
-We don't have to set the scale to 0.1, it can be set to whatever makes sense for the variable we want (pH, nitrate, etc,) I just don't want the labels to blur together.
+How can I set up a loop that allows me to input one characteristic at a time, have it plot the graph, and then prompt me to input another characteristic or stop the loop?
 
-Goal: Plot two variables on the same time axis, and label both characteristics on the y-axis.
+## Prompt 6:
 
-Model: ChatGPT
-
-Prompt: 
-
-What if I want to display two values at the same time. Can you prompt if I want 1 or 2 values, and then ask me to input the values I want. For example:
-
-Goal: Ensure each y-axis is labeled correctly when two characteristics are plotted.
+Goal: Modify the code so that two characteristics can be plotted on separate axes.
 
 Model: ChatGPT
 
-Prompt: 
+Prompt:
 
-On the y axis, when I input two values, it gives me "value". I want that axis to display the two variables that I input.
+I want the code to allow me to input a second characteristic and plot both on separate axes. The graph should display the two characteristics on the Y-axis, one on the left and one on the right.
 
-Goal: Display each of the two selected characteristics on separate y-axes for better scale readability.
+## Prompt 7:
+
+Goal: Adjust the scaling for each characteristic on the graph’s y-axis to ensure proper visualization.
 
 Model: ChatGPT
 
-Prompt: 
+Prompt:
 
-I actually want one input to plot on the left side of the graph, and one input to plot on the right side. That way, if I compare say arsenic to aluminum, their values might be vastly different but the graph is still able to be interpreted.
+Can you modify the plot such that the y-axis values for each characteristic are scaled properly, ensuring that they don’t overlap? For instance, if one characteristic has values ranging from 0 to 1000, and another from 0 to 10, it should be visually comparable.
+
+## Prompt 8:
+
+Goal: Implement dynamic step size adjustment for different characteristics (like pH) for better scaling.
+
+Model: ChatGPT
+
+Prompt:
+
+When inputting characteristics like pH or nitrate, I need to adjust the axis scaling based on the variable being plotted. Can you implement a dynamic approach to set the step size for the y-axis?
+
+## Prompt 9:
+
+Goal: Resolve errors related to adjusting the step size while ensuring proper scaling for different variables.
+
+Model: ChatGPT
+
+Prompt:
+
+I am getting errors when trying to adjust the step size for pH and other characteristics. How can I fix this error while keeping the axis scaling appropriate for different values?
+
+## Prompt 10:
+
+Goal: Improve plotting to separate different monitoring sites in the graph with proper scaling and adjustable step size.
+
+Model: ChatGPT
+
+Prompt:
+
+I am working with a CSV file with water quality data. When plotting, I want the graph to display each site's data separately in different colors. Also, how can I dynamically adjust the step size based on the characteristic's range?
+
+## Prompt 11:
+
+Goal: Ensure that the y-axis ticks are adjusted dynamically based on input values.
+
+Model: ChatGPT
+
+Prompt:
+
+I want the graph to display a range of values that can be adjusted based on the characteristic entered, and ensure that the ticks on the y-axis are appropriate for each plot.
+
+## Prompt 12:
+
+Goal: Plot two water quality characteristics with proper scaling on separate axes.
+
+Model: ChatGPT
+
+Prompt:
+
+I want the y-axis to display both characteristics on the left and right sides, respectively. Can you help me plot the data for two different water quality variables and scale them separately so that the data doesn’t overlap?
+
+## Prompt 13:
+
+Goal: Allow input for multiple characteristics to be plotted on separate y-axes with correct scaling.
+
+Model: ChatGPT
+
+Prompt:
+
+How do I modify the code so that two different water quality characteristics can be plotted on separate y-axes, and the user is prompted to enter values and input new variables for plotting?
+
+## Prompt 14:
+
+Goal: Modify the Python function to plot input characteristics on separate y-axes without overlap.
+
+Model: ChatGPT
+
+Prompt:
+
+Can you modify the Python function such that it prompts for the characteristics to be compared and plots them on the left and right sides of the graph without overlapping their scales?
+
+## Prompt 15:
+
+Goal: Allow for plotting multiple characteristics on separate axes with independent scaling.
+
+Model: ChatGPT
+
+Prompt:
+
+How can I allow the user to input multiple characteristics to plot them on separate y-axes, with each characteristic being plotted on its own scale on either the left or right axis?
+
+## Prompt 16:
+
+Goal: Ensure proper scaling when comparing two characteristics with vastly different value ranges on separate axes.
+
+Model: ChatGPT
+
+Prompt:
+
+I want the graph to scale each characteristic based on its range. So when comparing, for example, arsenic and aluminum, the graph should show their values properly scaled and displayed on separate axes.
+
+## Prompt 17:
+
+Goal: Ensure dynamic scaling of the y-axes based on the characteristics being compared.
+
+Model: ChatGPT
+
+Prompt:
+
+How can I ensure the y-axes are dynamically scaled based on the characteristics that are input? For example, arsenic and aluminum should be plotted on separate axes, with their values scaled so they’re visually interpretable on the graph.
+
+## Prompt 18:
+
+Goal: Dynamically scale the y-axes for multiple water quality characteristics, keeping them visually interpretable.
+
+Model: ChatGPT
+
+Prompt:
+
+Can I modify the plotting function to use dynamically adjusted y-axes when comparing different water quality characteristics, where the range for each axis is chosen based on the characteristic's values?
+
+## Prompt 19:
+
+Goal: Ensure that the y-axes for two characteristics with different value ranges are scaled properly.
+
+Model: ChatGPT
+
+Prompt:
+
+I want to compare two characteristics with very different value ranges. How can I ensure that the y-axes for these characteristics are dynamically scaled so that their values are both represented accurately?
+
+## Prompt 20:
+
+Goal: Implement a plot with dynamic y-axis scaling for comparing two characteristics, each on its own axis.
+
+Model: ChatGPT
+
+Prompt:
+
+I want to prompt the user for one or two characteristics and have the graph display them on the left and right y-axes, ensuring proper scaling and no overlap of data. How can I implement this functionality?
+
 
 # Final code for part 2a:
 
