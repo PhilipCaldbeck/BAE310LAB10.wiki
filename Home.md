@@ -366,6 +366,7 @@ map_display
 
 
 # Part 2 - What's Trending:
+Below you will find the prompts used to generate the code for Part 2a:
 
 ## Prompt 1:
 
@@ -579,7 +580,7 @@ I want to prompt the user for one or two characteristics and have the graph disp
 
 ## Final code for part 2a:
 
-Below you will find the prompts used to generate the code for Part 2a:
+
 
 ```
 import pandas as pd
@@ -679,6 +680,7 @@ while True:
 
 
 # Part 3 - Streamlit
+Below you will find the prompts used to generate the code for Part 2b:
 
 ## Prompt 1
 
@@ -851,7 +853,7 @@ Prompt:
 "FileNotFoundError: [Errno 2] No such file or directory: 'path_to_database1.csv'"
 
 ## Final code for part 2b:
-Below you will find the prompts used to generate the code for Part 2b:
+
 
 ```
 
