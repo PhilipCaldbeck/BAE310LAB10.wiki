@@ -24,7 +24,7 @@ This lab involved using Python, Pandas, and AI tools to analyze water quality da
 
 * pandas
 
-* matplotlib / seaborn / plotly
+* matplotlib
 
 * streamlit
 
@@ -45,8 +45,6 @@ This lab involved using Python, Pandas, and AI tools to analyze water quality da
 * LLM AI Tool
 
 * Web Browser
-
-* Lab Report Template
 
 
 # Assembly Procedure:
