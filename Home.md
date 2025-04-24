@@ -139,7 +139,6 @@ Edit streamlit_app.py with the help of the LLM to:
 
 # Test Procedures:
 
-These test procedures will help ensure that each component of the code, data visualizations, and the Streamlit app are working correctly and meet all requirements specified in the lab instructions document.
 
 ### Test 1: Verify Data Import
 
