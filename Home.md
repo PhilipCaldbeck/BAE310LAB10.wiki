@@ -55,7 +55,7 @@ This lab involved using Python, Pandas, and AI tools to analyze water quality da
 
 1.2. Sign into your GitHub account (or create one if you don’t have it).
 
-1.3. Sign up for Streamlit Community Cloud (https://streamlit.io/) using GitHub for easy integration.
+1.3. Sign up for Streamlit Community Cloud using GitHub for easy integration.
 
 1.4. Choose a Python environment.
 
