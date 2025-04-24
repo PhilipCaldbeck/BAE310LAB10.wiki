@@ -579,6 +579,8 @@ I want to prompt the user for one or two characteristics and have the graph disp
 
 ## Final code for part 2a:
 
+Below you will find the prompts used to generate the code for Part 2a:
+
 ```
 import pandas as pd
 import matplotlib.pyplot as plt
@@ -849,6 +851,7 @@ Prompt:
 "FileNotFoundError: [Errno 2] No such file or directory: 'path_to_database1.csv'"
 
 ## Final code for part 2b:
+Below you will find the prompts used to generate the code for Part 2b:
 
 ```
 
