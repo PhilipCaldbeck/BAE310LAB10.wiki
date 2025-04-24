@@ -1,6 +1,6 @@
 # Laboratory 10: Python and AI
 
-Welcome to the BAE305-SP25-Lab wiki!
+Welcome to the BAE305-SP25-10 Lab wiki!
 
 By: Philip Caldbeck
 
