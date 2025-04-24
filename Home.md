@@ -150,10 +150,11 @@ Streamlit app URL.
 6.4. Ensure your Streamlit app is live and publicly accessible.
 
 # Test Procedures:
-Test Procedures for Lab 10 – Python and AI (BAE 305)
+
 These test procedures will help ensure that each component of your lab—Python code, data visualizations, and the Streamlit app—is working correctly and meets all requirements.
 
-Test 1: Verify Data Import
+### Test 1: Verify Data Import
+
 Purpose: Confirm that both station.csv and narrowresult.csv can be successfully read into a Pandas DataFrame.
 
 Steps:
@@ -166,7 +167,7 @@ Ensure there are no errors, and the data matches what is seen in Excel/Sheets.
 
 Pass Criteria: Data loads with correct columns and no critical errors.
 
-Test 2: Unique Station Extraction
+### Test 2: Unique Station Extraction
 Purpose: Confirm that the function for extracting unique stations works as expected.
 
 Steps:
@@ -179,7 +180,7 @@ Check the output to ensure no station is repeated.
 
 Pass Criteria: All station names and coordinates appear once and match the original dataset.
 
-Test 3: Mapping Station Locations
+### Test 3: Mapping Station Locations
 Purpose: Verify that the station map displays all locations correctly.
 
 Steps:
@@ -192,7 +193,7 @@ Cross-check station locations with known coordinates (spot check 3–5 sites).
 
 Pass Criteria: All stations are mapped and clickable (if interactive), with correct locations.
 
-Test 4: Plotting Single Characteristic
+### Test 4: Plotting Single Characteristic
 Purpose: Ensure the plot for a single contaminant shows trends by site.
 
 Steps:
@@ -205,7 +206,7 @@ Check for a legend, labeled axes, and consistent time range.
 
 Pass Criteria: Graph is legible, correct sites appear, and data trends make sense over time.
 
-Test 5: Dual-Characteristic Plot
+### Test 5: Dual-Characteristic Plot
 Purpose: Test that the code correctly plots two selected characteristics at the same time.
 
 Steps:
@@ -218,7 +219,7 @@ Validate that both plots update dynamically and are distinguishable by color/lab
 
 Pass Criteria: Both data series appear clearly, without overlap or confusion.
 
-Test 6: Streamlit App Upload
+### Test 6: Streamlit App Upload
 Purpose: Confirm that both CSV files can be uploaded in the Streamlit app.
 
 Steps:
@@ -231,7 +232,7 @@ Ensure files load without errors and data appears in tables or is used downstrea
 
 Pass Criteria: App accepts both files and updates without crashing.
 
-Test 7: Filter by Contaminant and Date
+### Test 7: Filter by Contaminant and Date
 Purpose: Verify that the app filters data based on selected contaminant, value range, and date range.
 
 Steps:
@@ -244,7 +245,7 @@ Check that only relevant data is displayed on the map and in plots.
 
 Pass Criteria: Displayed results strictly match filter settings.
 
-Test 8: Map and Trend Update
+### Test 8: Map and Trend Update
 Purpose: Confirm that the app dynamically updates both the map and the trend plot based on filters.
 
 Steps:
@@ -257,7 +258,7 @@ Confirm the trend plot updates accordingly.
 
 Pass Criteria: Both outputs reflect the filter changes in real time.
 
-Test 9: Deployment Verification
+### Test 9: Deployment Verification
 Purpose: Ensure the app is successfully deployed and accessible to others.
 
 Steps:
@@ -703,6 +704,10 @@ while True:
         break
 ```
 
+
+
+
+
 Part 3 - Streamlit
 
 ## Prompt 1
@@ -971,7 +976,9 @@ while True:
 
 Conclusion:
 
+Lab 10 offered an engaging hands-on experience in using Python and AI tools to analyze and visualize water quality data. By working with real datasets from the USGS, we learned how to clean, filter, and display meaningful environmental information using the Pandas library and data visualization tools. Through the guidance of a large language model (LLM), we efficiently built Python functions for mapping station locations and plotting trends in contaminants over time. The ability to integrate AI assistance into the programming process not only streamlined development but also demonstrated how these technologies can enhance accuracy and problem-solving in environmental engineering.
 
+A major takeaway from this lab is the practical application of data science skills in building user-friendly tools for environmental monitoring. By deploying a working Streamlit app, we practiced full-stack data app development—from data handling and filtering to frontend deployment using GitHub and Streamlit Cloud. These skills are directly transferable to real-world scenarios where environmental data needs to be interpreted and shared with stakeholders. The lab reinforced critical concepts in data visualization, coding, and web deployment, while highlighting how AI can serve as a collaborative tool in solving complex engineering problems.
 
 
 
