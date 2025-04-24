@@ -973,6 +973,13 @@ while True:
     if user_input.lower() != 'yes':
         break
 ```
+# Streamlit App
+
+Here is a link to the codespace that houses the app created:
+
+https://supreme-yodel-x5pqr5g6qqpxc6pwr.github.dev/
+
+* Note: This app worked during lab, but for some reason it does not work now. I was unable to get the link to the app to load. I hope this will suffice but if not I will need some help troubleshooting why the app will not load...
 
 Conclusion:
 
