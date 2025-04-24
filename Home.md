@@ -50,34 +50,47 @@ Lab 10 for BAE 305 guides students through using Python, Pandas, and AI tools to
 This procedure outlines the step-by-step setup and execution of Lab 10. Follow each step carefully to complete the lab, build your app, and prepare your final submission.
 
 ### 1. Prepare Your Environment
+
 1.1. Ensure your computer has internet access.
+
 1.2. Sign into your GitHub account (or create one if you don’t have it).
+
 1.3. Sign up for Streamlit Community Cloud (https://streamlit.io/) using GitHub for easy integration.
+
 1.4. Choose a Python environment:
 
 Recommended: Google Colab, Anaconda, or GitHub Codespaces.
 
-2. Obtain and Examine the Data
+### 2. Obtain and Examine the Data
+
 2.1. Download the following CSV files from Canvas:
 
 station.csv
 
 narrowresult.csv
+
 2.2. Open both files using Excel, Google Sheets, or a text editor.
+
 2.3. Review the column headers and note useful fields such as location, characteristic names, values, and timestamps.
 
-3. Part 1 – Map Station Locations
+### 3. Part 1 – Map Station Locations
+
 3.1. Upload station.csv to your Python environment.
+
 3.2. Use a Pandas script to:
 
 Read the CSV file into a DataFrame.
 
 Filter for unique station names and coordinates.
+
 3.3. Use a mapping library (e.g., folium, pydeck, or plotly) to plot the stations on a map.
+
 3.4. Ask your LLM (e.g., ChatGPT) to generate or help debug your code.
 
-4. Part 2 – Plot Contaminant Trends
+### 4. Part 2 – Plot Contaminant Trends
+
 4.1. Upload narrowresult.csv to your environment.
+
 4.2. Use Pandas to:
 
 Read and clean the data (handle missing values, format dates).
@@ -85,9 +98,11 @@ Read and clean the data (handle missing values, format dates).
 Filter by a chosen contaminant (e.g., Nitrate, Phosphorus).
 
 Group data by site and plot values over time using matplotlib, plotly, or seaborn.
+
 4.3. Modify the code to allow two contaminants to be selected and plotted at once, with different Y-axes if necessary.
 
-5. Part 3 – Build and Deploy the Streamlit App
+### 5. Part 3 – Build and Deploy the Streamlit App
+
 5.1. On GitHub:
 
 Create a new public repository named something like water-quality-app.
@@ -115,10 +130,13 @@ Filter and map stations within those criteria.
 Plot time-series trends for the selected contaminant(s).
 
 5.4. Test the app using the Simple Browser window or directly from the Streamlit app URL.
+
 5.5. Debug any issues and ask your LLM for help if needed.
 
-6. Finalize and Submit
+### 6. Finalize and Submit
+
 6.1. Add a requirements.txt file to your GitHub repo with all used libraries (e.g., streamlit, pandas, matplotlib, etc.).
+
 6.2. Commit all changes with meaningful messages.
 
 6.3. In your lab report, include:
