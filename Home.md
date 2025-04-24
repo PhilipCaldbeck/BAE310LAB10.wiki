@@ -1,17 +1,9 @@
-
-
-
-
-
-
-
-
-
-# BAE310LAB10
-
 Laboratory 10: Python and AI
+
 By: Philip Caldbeck
+
 23 April 2025
+
 Summary:
 
 
