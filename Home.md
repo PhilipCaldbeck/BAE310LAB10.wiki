@@ -11,21 +11,17 @@ Lab 10 for BAE 305 guides students through using Python, Pandas, and AI tools to
 # Materials:
 * Computer with Internet Access
 
-* Required for running Python, accessing cloud environments, and deploying the app.
-
 * Python IDE or Environment
-
-* Recommended: Google Colab, Anaconda, or GitHub Codespaces.
 
 * Python Libraries
 
-* pandas – For data analysis and manipulation
+* pandas
 
-* matplotlib / seaborn / plotly – For plotting and visualization
+* matplotlib / seaborn / plotly
 
-* streamlit – For building and deploying the web app
+* streamlit
 
-* geopandas / folium / pydeck (optional) – For mapping station locations
+* geopandas / folium / pydeck (optional)
 
 * Additional libraries as needed (e.g., numpy, datetime)
 
@@ -37,27 +33,17 @@ Lab 10 for BAE 305 guides students through using Python, Pandas, and AI tools to
 
 * GitHub Account
 
-* For hosting the Streamlit app code and managing version control.
 
 * Streamlit Community Cloud Account
 
-* For deploying and hosting the web application online.
-
 * LLM AI Tool
-
-* Such as ChatGPT or another AI assistant to help generate and debug Python code.
 
 * Web Browser
 
-* To access GitHub, Streamlit, Google Colab, and test the deployed app.
-
 * Text Editor (if needed)
-
-* To manually edit code files (e.g., Visual Studio Code, built-in GitHub editor).
 
 * Lab Report Template
 
-* To record prompts, goals, model names, GitHub repository links, and the Streamlit app URL.
 
 # Assembly Procedure:
 Assembly Procedure for Lab 10 – Python and AI (BAE 305)
