@@ -880,99 +880,95 @@ Prompt:
 # Final code for part 2b:
 
 ```
+
+import streamlit as st
 import pandas as pd
 import matplotlib.pyplot as plt
-from matplotlib.ticker import MaxNLocator
 
-def plot_water_quality_characteristic(csv_file, characteristic_name):
-    # Read the CSV file into a DataFrame
-    df = pd.read_csv(csv_file)
-    
-    # Clean up the 'CharacteristicName' column by stripping extra spaces and converting to lowercase
-    df['CharacteristicName'] = df['CharacteristicName'].str.strip().str.lower()
-    
-    # Check if the characteristic name exists in the dataset (case insensitive)
-    if characteristic_name.lower() not in df['CharacteristicName'].unique():
-        print(f"Warning: '{characteristic_name}' not found in the dataset.")
-        print("Available characteristics:", df['CharacteristicName'].unique())  # Print available characteristics
+# Function to filter and prepare data
+def plot_water_quality_characteristic(df, characteristic_name):
+    df['characteristicname'] = df['characteristicname'].str.strip().str.lower()
+    char_lower = characteristic_name.lower()
+
+    if char_lower not in df['characteristicname'].unique():
+        st.warning(f"'{characteristic_name}' not found in the dataset.")
         return None
-    
-    # Filter the data for the desired characteristic (case insensitive)
-    filtered_df = df[df['CharacteristicName'] == characteristic_name.lower()]
-    
-    # Check if the filtered DataFrame is empty
+
+    filtered_df = df[df['characteristicname'] == char_lower].copy()
     if filtered_df.empty:
-        print(f"No data available for {characteristic_name}.")
+        st.warning(f"No data available for {characteristic_name}.")
         return None
-    
-    # Convert 'ActivityStartDate' to datetime format (use .loc to avoid the SettingWithCopyWarning)
-    filtered_df.loc[:, 'ActivityStartDate'] = pd.to_datetime(filtered_df['ActivityStartDate'], errors='coerce')
-    
-    # Drop rows where 'ActivityStartDate' or 'ResultMeasureValue' are NaN
-    filtered_df = filtered_df.dropna(subset=['ActivityStartDate', 'ResultMeasureValue'])
-    
-    # Ensure 'ResultMeasureValue' is numeric
-    filtered_df.loc[:, 'ResultMeasureValue'] = pd.to_numeric(filtered_df['ResultMeasureValue'], errors='coerce')
-    
-    # Remove rows where 'ResultMeasureValue' is NaN after conversion
-    filtered_df = filtered_df.dropna(subset=['ResultMeasureValue'])
-    
-    # Sort by date to ensure the lines are in the correct order
-    filtered_df = filtered_df.sort_values('ActivityStartDate')
-    
+
+    filtered_df['activitystartdate'] = pd.to_datetime(filtered_df['activitystartdate'], errors='coerce')
+    filtered_df = filtered_df.dropna(subset=['activitystartdate', 'resultmeasurevalue'])
+    filtered_df['resultmeasurevalue'] = pd.to_numeric(filtered_df['resultmeasurevalue'], errors='coerce')
+    filtered_df = filtered_df.dropna(subset=['resultmeasurevalue'])
+    filtered_df = filtered_df.sort_values('activitystartdate')
+
     return filtered_df
 
-def plot_dual_axis(csv_file, characteristic_1, characteristic_2):
-    # Plot setup
+# Function to generate dual-axis plot
+def plot_dual_axis(df, characteristic_1, characteristic_2):
     fig, ax1 = plt.subplots(figsize=(12, 6))
 
-    # Plot the first characteristic (left y-axis)
-    filtered_df_1 = plot_water_quality_characteristic(csv_file, characteristic_1)
+    filtered_df_1 = plot_water_quality_characteristic(df, characteristic_1)
     if filtered_df_1 is None:
-        return  # Exit if no data for characteristic_1
-    
+        return
+
     ax1.set_xlabel('Time')
     ax1.set_ylabel(f'{characteristic_1.capitalize()} Value', color='tab:blue')
-    ax1.plot(filtered_df_1['ActivityStartDate'], filtered_df_1['ResultMeasureValue'], label=f'{characteristic_1.capitalize()}', color='tab:blue')
+    ax1.plot(filtered_df_1['activitystartdate'], filtered_df_1['resultmeasurevalue'],
+             label=characteristic_1.capitalize(), color='tab:blue')
     ax1.tick_params(axis='y', labelcolor='tab:blue')
-    
-    # Create a second y-axis (right side)
+
     ax2 = ax1.twinx()
-    
-    # Plot the second characteristic (right y-axis)
-    filtered_df_2 = plot_water_quality_characteristic(csv_file, characteristic_2)
+    filtered_df_2 = plot_water_quality_characteristic(df, characteristic_2)
     if filtered_df_2 is None:
-        return  # Exit if no data for characteristic_2
-    
+        return
+
     ax2.set_ylabel(f'{characteristic_2.capitalize()} Value', color='tab:red')
-    ax2.plot(filtered_df_2['ActivityStartDate'], filtered_df_2['ResultMeasureValue'], label=f'{characteristic_2.capitalize()}', color='tab:red')
+    ax2.plot(filtered_df_2['activitystartdate'], filtered_df_2['resultmeasurevalue'],
+             label=characteristic_2.capitalize(), color='tab:red')
     ax2.tick_params(axis='y', labelcolor='tab:red')
-    
-    # Customize the plot
+
     plt.title(f'{characteristic_1.capitalize()} vs {characteristic_2.capitalize()} Over Time')
     ax1.legend(loc='upper left')
     ax2.legend(loc='upper right')
     plt.xticks(rotation=45)
     plt.grid(True)
-
-    # Display the plot
     plt.tight_layout()
-    plt.show()
+    st.pyplot(fig)
 
-# Example usage: Prompt the user for two characteristics to plot
-while True:
-    characteristic_1 = input("Enter the first water quality characteristic (e.g., pH, nitrate, etc.): ")
-    characteristic_2 = input("Enter the second water quality characteristic (e.g., pH, nitrate, etc.): ")
-    
-    plot_dual_axis('narrowresult.csv', characteristic_1, characteristic_2)
-    
-    user_input = input("Would you like to enter another set of characteristics? (yes/no): ").strip()
-    if user_input.lower() != 'yes':
-        break
+# Streamlit app
+def main():
+    st.title('Water Quality Characteristics Comparison')
+
+    uploaded_file = st.file_uploader("Upload your CSV file", type=["csv"])
+
+    if uploaded_file is not None:
+        df = pd.read_csv(uploaded_file)
+        df.columns = df.columns.str.strip().str.lower()
+
+        required_columns = ['characteristicname', 'activitystartdate', 'resultmeasurevalue']
+        if not all(col in df.columns for col in required_columns):
+            st.error("CSV file is missing one or more required columns: 'CharacteristicName', 'ActivityStartDate', 'ResultMeasureValue'")
+            return
+
+        characteristics = df['characteristicname'].dropna().unique()
+        characteristic_1 = st.selectbox("Select the first characteristic", characteristics)
+        characteristic_2 = st.selectbox("Select the second characteristic", characteristics)
+
+        if characteristic_1 and characteristic_2:
+            plot_dual_axis(df, characteristic_1, characteristic_2)
+
+if __name__ == "__main__":
+    main()
+
 ```
+
 # Streamlit App
 
-Here is a link to the codespace that houses the app created:
+Upload the narrowresult.csv file when prompted within the app. Here is a link to run the app created:
 
 (https://potential-space-happiness-v6r7p6j47j64cpqgp-8501.app.github.dev/)
 
