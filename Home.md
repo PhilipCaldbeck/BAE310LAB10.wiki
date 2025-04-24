@@ -60,19 +60,17 @@ This procedure outlines the step-by-step setup and execution of Lab 10. Follow e
 
 1.3. Sign up for Streamlit Community Cloud (https://streamlit.io/) using GitHub for easy integration.
 
-1.4. Choose a Python environment:
-
-Recommended: Google Colab, Anaconda, or GitHub Codespaces.
+1.4. Choose a Python environment.
 
 ### 2. Obtain and Examine the Data
 
 2.1. Download the following CSV files from Canvas:
 
-station.csv
+* station.csv
 
-narrowresult.csv
+* narrowresult.csv
 
-2.2. Open both files using Excel, Google Sheets, or a text editor.
+2.2. Open both files using Excel
 
 2.3. Review the column headers and note useful fields such as location, characteristic names, values, and timestamps.
 
@@ -80,13 +78,9 @@ narrowresult.csv
 
 3.1. Upload station.csv to your Python environment.
 
-3.2. Use a Pandas script to:
+3.2. Use a Pandas script to read the CSV file and filter for unique station names and coordinates.
 
-Read the CSV file into a DataFrame.
-
-Filter for unique station names and coordinates.
-
-3.3. Use a mapping library (e.g., folium, pydeck, or plotly) to plot the stations on a map.
+3.3. Use a mapping library (e.g., folium) to plot the stations on a map.
 
 3.4. Ask your LLM (e.g., ChatGPT) to generate or help debug your code.
 
@@ -94,13 +88,7 @@ Filter for unique station names and coordinates.
 
 4.1. Upload narrowresult.csv to your environment.
 
-4.2. Use Pandas to:
-
-Read and clean the data (handle missing values, format dates).
-
-Filter by a chosen contaminant (e.g., Nitrate, Phosphorus).
-
-Group data by site and plot values over time using matplotlib, plotly, or seaborn.
+4.2. Use Pandas to read and clean the data and filter by a chosen contaminant (e.g., Nitrate, Phosphorus). Group data by site and plot values over time using matplotlib.
 
 4.3. Modify the code to allow two contaminants to be selected and plotted at once, with different Y-axes if necessary.
 
@@ -108,29 +96,29 @@ Group data by site and plot values over time using matplotlib, plotly, or seabor
 
 5.1. On GitHub:
 
-Create a new public repository named something like water-quality-app.
+* Create a new public repository.
 
-Add a blank file named streamlit_app.py. Commit it.
+* Add a blank file named streamlit_app.py. Commit it.
 
 5.2. On Streamlit.io:
 
-Click Create app, then select the GitHub repo you just made.
+* Click Create app, then select the GitHub repo you just made.
 
-Choose main as the branch and streamlit_app.py as the main file path.
+* Choose main as the branch and streamlit_app.py as the main file path.
 
-Set a custom App URL and click Deploy.
+* Set a custom App URL and click Deploy.
 
 5.3. In Codespaces or your chosen editor:
 
-Edit streamlit_app.py with the help of your LLM to:
+Edit streamlit_app.py with the help of the LLM to:
 
-Upload and load both CSV files.
+* Upload and load both CSV files.
 
-Allow users to select a contaminant, date range, and value range.
+* Allow users to select a contaminant, date range, and value range.
 
-Filter and map stations within those criteria.
+* Filter and map stations within those criteria.
 
-Plot time-series trends for the selected contaminant(s).
+* Plot time-series trends for the selected contaminant(s).
 
 5.4. Test the app using the Simple Browser window or directly from the Streamlit app URL.
 
@@ -144,23 +132,20 @@ Plot time-series trends for the selected contaminant(s).
 
 6.3. In your lab report, include:
 
-All prompts used (with Goal, Model, and Prompt format).
+* All prompts used (with Goal, Model, and Prompt format).
 
-GitHub repository URL.
+* GitHub repository URL.
 
-Streamlit app URL.
+* Streamlit app URL.
 
 6.4. Ensure your Streamlit app is live and publicly accessible.
 
 # Test Procedures:
 
-These test procedures will help ensure that each component of your lab—Python code, data visualizations, and the Streamlit app—is working correctly and meets all requirements.
+These test procedures will help ensure that each component of the code, data visualizations, and the Streamlit app are working correctly and meet all requirements specified in the lab instructions document.
 
 ### Test 1: Verify Data Import
 
-Purpose: Confirm that both station.csv and narrowresult.csv can be successfully read into a Pandas DataFrame.
-
-Steps:
 
 Run the script that reads each CSV file using pd.read_csv().
 
@@ -171,9 +156,7 @@ Ensure there are no errors, and the data matches what is seen in Excel/Sheets.
 Pass Criteria: Data loads with correct columns and no critical errors.
 
 ### Test 2: Unique Station Extraction
-Purpose: Confirm that the function for extracting unique stations works as expected.
 
-Steps:
 
 Run the function to filter and display unique station names and coordinates.
 
@@ -184,9 +167,7 @@ Check the output to ensure no station is repeated.
 Pass Criteria: All station names and coordinates appear once and match the original dataset.
 
 ### Test 3: Mapping Station Locations
-Purpose: Verify that the station map displays all locations correctly.
 
-Steps:
 
 Run your map generation code (e.g., using folium or pydeck).
 
@@ -197,9 +178,7 @@ Cross-check station locations with known coordinates (spot check 3–5 sites).
 Pass Criteria: All stations are mapped and clickable (if interactive), with correct locations.
 
 ### Test 4: Plotting Single Characteristic
-Purpose: Ensure the plot for a single contaminant shows trends by site.
 
-Steps:
 
 Filter for one contaminant (e.g., Nitrate).
 
@@ -210,9 +189,7 @@ Check for a legend, labeled axes, and consistent time range.
 Pass Criteria: Graph is legible, correct sites appear, and data trends make sense over time.
 
 ### Test 5: Dual-Characteristic Plot
-Purpose: Test that the code correctly plots two selected characteristics at the same time.
 
-Steps:
 
 Select two characteristics (e.g., Nitrate and Phosphorus).
 
@@ -223,9 +200,7 @@ Validate that both plots update dynamically and are distinguishable by color/lab
 Pass Criteria: Both data series appear clearly, without overlap or confusion.
 
 ### Test 6: Streamlit App Upload
-Purpose: Confirm that both CSV files can be uploaded in the Streamlit app.
 
-Steps:
 
 Open the deployed app using the Streamlit URL.
 
@@ -236,9 +211,7 @@ Ensure files load without errors and data appears in tables or is used downstrea
 Pass Criteria: App accepts both files and updates without crashing.
 
 ### Test 7: Filter by Contaminant and Date
-Purpose: Verify that the app filters data based on selected contaminant, value range, and date range.
 
-Steps:
 
 Choose a contaminant and specify value/date ranges using sliders or input boxes.
 
@@ -249,9 +222,7 @@ Check that only relevant data is displayed on the map and in plots.
 Pass Criteria: Displayed results strictly match filter settings.
 
 ### Test 8: Map and Trend Update
-Purpose: Confirm that the app dynamically updates both the map and the trend plot based on filters.
 
-Steps:
 
 Change the contaminant and range settings.
 
@@ -262,9 +233,7 @@ Confirm the trend plot updates accordingly.
 Pass Criteria: Both outputs reflect the filter changes in real time.
 
 ### Test 9: Deployment Verification
-Purpose: Ensure the app is successfully deployed and accessible to others.
 
-Steps:
 
 Visit the public Streamlit app URL from a different browser or device.
 
