@@ -19,6 +19,7 @@ By: Philip Caldbeck
 # Test Procedures:
 
 # Results:
+
 # Part 1 -  Map It:
 
 Below you will find the prompts used to generate the code for Part 1:
@@ -92,7 +93,7 @@ OrganizationIdentifier OrganizationFormalName ActivityIdentifier ActivityStartDa
 
 Here is the final code that ChatGPT created as a result of the prompts provided to it:
 
-# Final code for part 1:
+## Final code for part 1:
 
 ```
 import pandas as pd
@@ -452,109 +453,175 @@ while True:
 
 Part 3 - Streamlit
 
-Goal: To generate a Streamlit app that allows the user to upload both databases, search for a contaminant in the databases, define the range of values and dates, and display a map and trend over time.
+## Prompt 1
+
+Goal: Develop a Streamlit app for uploading two water quality databases, filtering by contaminant, date, and value range, then displaying a map and trend graph.
 
 Model: ChatGPT-4
 
-Prompt: 
+Prompt:
 
-"In this section your goal is to develop a Streamlit app that allows the user to upload both databases used in Part 1 and 2, to search for a contaminant in the databases. Once a contaminant has been selected you should be able to define the range of values and dates that you want to show. After modifying the ranges, update the map showing the location of the
+"In this section your goal is to develop a Streamlit app that allows the user to upload both
+databases used in Part 1 and 2, to search for a contaminant in the databases. Once a
+contaminant has been selected you should be able to define the range of values and dates that
+you want to show. After modifying the ranges, update the map showing the location of the
 
-stations with the contaminant within that range and measured during the time frame. It should also show you a trend over time of the contaminant in all the stations shown.
+stations with the contaminant within that range and measured during the time frame. It should
+also show you a trend over time of the contaminant in all the stations shown.
 
-b. Ask your preferred LLM AI to help you generate the app for streamlit and copy and paste the result under the streamlit_app.py file. You will be able to run the app as soon as it is saved."
+b. Ask your preferred LLM AI to help you generate the app for streamlit and copy and
+paste the result under the streamlit_app.py file. You will be able to run the app as soon
+as it is saved."
 
-Goal: To ask for help in generating a Streamlit app to load, filter, and visualize data related to water contaminants.
+## Prompt 2
 
-Model: ChatGPT-4
-
-Prompt: "can you generate a streamlit app for me? I need it to load the water quality datasets (station and narrowresult) and let me filter by a contaminant, date, and value range. Then display a map and a trend graph of the filtered data."
-
-Goal: To ask how to set up and install dependencies for a Streamlit app when using GitHub online.
-
-Model: ChatGPT-4
-
-Prompt: "how do i install the dependencies if im using github. can i save the github to my computer manually?"
-
-Goal: To get clarification on how to install dependencies for a Streamlit app while using GitHub directly.
+Goal: Generate a Streamlit app that loads and filters the water quality datasets, and plots data accordingly.
 
 Model: ChatGPT-4
 
-Prompt: "can i type the dependencies into the .py file i created?"
+Prompt:
 
-Goal: 
+"can you generate a streamlit app for me? I need it to load the water quality datasets (station and narrowresult) and let me filter by a contaminant, date, and value range. Then display a map and a trend graph of the filtered data."
 
-To ask about installing dependencies in a GitHub repository through an online interface, and if dependencies need to be manually installed on a local machine.
+## Prompt 3
 
-Model: ChatGPT-4
-
-Prompt: "im using github online"
-
-Goal: To clarify how to install required Python packages using a requirements file for a Streamlit app in an online GitHub setup.
+Goal: Understand how to install dependencies when using GitHub.
 
 Model: ChatGPT-4
 
-Prompt: "how do i type the dependencies into requirements.txt if im using github online?"
+Prompt:
 
-Goal: To verify whether the pip install -r requirements.txt command should be typed in Streamlit or somewhere else.
+"how do i install the dependencies if im using github. can i save the github to my computer manually?"
 
-Model: ChatGPT-4
+## Prompt 4
 
-Prompt: "where do i type this? in streamlit? pip install -r requirements.txt"
-
-Goal: To find a solution for installing dependencies when using GitHub and whether downloading the repository locally is necessary.
+Goal: Ask whether dependencies can be specified directly in a .py file.
 
 Model: ChatGPT-4
 
-Prompt: "im using github online, where do i type this?"
+Prompt:
 
-Goal: To seek guidance on how to upload and access CSV files from GitHub in a Streamlit app.
+"can i type the dependencies into the .py file i created?"
 
-Model: ChatGPT-4
+## Prompt 5
 
-Prompt: "should i upload the csv file to github?"
-
-Goal: To troubleshoot the FileNotFoundError related to loading CSV files in the Streamlit app.
+Goal: Clarify how to install packages when using GitHub’s online interface.
 
 Model: ChatGPT-4
 
-Prompt: "FileNotFoundError: [Errno 2] No such file or directory: 'path_to_database1.csv'"
+Prompt:
 
-Goal: To resolve the issue of loading CSV files correctly in the Streamlit app, with clarification on file paths and naming conventions.
+"im using github online"
 
-Model: ChatGPT-4
+## Prompt 6
 
-Prompt: "this is the path: narrowresult.csv"
-
-Goal: To update the Streamlit app's code for correct handling of file paths and Streamlit-specific caching.
+Goal: Ask how to define dependencies in requirements.txt on GitHub online.
 
 Model: ChatGPT-4
 
-Prompt: "can you provide a code with all of these changes"
+Prompt:
 
-Goal: To learn how to verify the location of CSV files used in the Streamlit app.
+"how do i type the dependencies into requirements.txt if im using github online?"
 
-Model: ChatGPT-4
+## Prompt 7
 
-Prompt: "how do i verify where the .csv are located?"
-
-Goal: To clarify where the CSV files should be located for correct app execution in a GitHub-based setup.
+Goal: Clarify where to run the command to install dependencies using pip.
 
 Model: ChatGPT-4
 
-Prompt: "this is the path: narrowresult.csv"
+Prompt:
 
-Goal: To resolve an error related to deprecated Streamlit caching methods (st.cache) and switch to the updated caching system (st.cache_data).
+"where do i type this? in streamlit? pip install -r requirements.txt"
 
-Model: ChatGPT-4
+## Prompt 8
 
-Prompt: "st.cache is deprecated and will be removed soon. Please use one of Streamlit's new caching commands, st.cache_data or st.cache_resource."
-
-Goal: To resolve the error of FileNotFoundError while loading the CSV file in the Streamlit app.
+Goal: Follow up on where to run pip commands when using GitHub’s online interface.
 
 Model: ChatGPT-4
 
-Prompt: "FileNotFoundError: [Errno 2] No such file or directory: 'path_to_database1.csv'"
+Prompt:
+
+"im using github online, where do i type this?"
+
+## Prompt 9
+
+Goal: Ask whether CSV files should be uploaded to GitHub for the app to access them.
+
+Model: ChatGPT-4
+
+Prompt:
+
+"should i upload the csv file to github?"
+
+## Prompt 10
+
+Goal: Report a FileNotFoundError when trying to read a CSV in the Streamlit app.
+
+Model: ChatGPT-4
+
+Prompt:
+
+"FileNotFoundError: [Errno 2] No such file or directory: 'path_to_database1.csv'"
+
+## Prompt 11
+
+Goal: Confirm and provide the actual file path for one of the CSVs being used.
+
+Model: ChatGPT-4
+
+Prompt:
+
+"this is the path: narrowresult.csv"
+
+## Prompt 12
+
+Goal: Request updated Streamlit code incorporating all the fixes discussed.
+
+Model: ChatGPT-4
+
+Prompt:
+
+"can you provide a code with all of these changes"
+
+## Prompt 13
+
+Goal: Ask how to verify where the .csv files are actually located for the app to read them.
+
+Model: ChatGPT-4
+
+Prompt:
+
+"how do i verify where the .csv are located?"
+
+## Prompt 14
+
+Goal: Clarify the CSV path for debugging the file loading error.
+
+Model: ChatGPT-4
+
+Prompt:
+
+"this is the path: narrowresult.csv"
+
+## Prompt 15
+
+Goal: Report the deprecation of st.cache and ask for updated usage.
+
+Model: ChatGPT-4
+
+Prompt:
+
+"st.cache is deprecated and will be removed soon. Please use one of Streamlit's new caching commands, st.cache_data or st.cache_resource."
+
+## Prompt 16
+
+Goal: Report an error traceback when attempting to run the app.
+
+Model: ChatGPT-4
+
+Prompt:
+
+"FileNotFoundError: [Errno 2] No such file or directory: 'path_to_database1.csv'"
 
 # Final code for part 2b:
 
