@@ -9,56 +9,55 @@ By: Philip Caldbeck
 Lab 10 for BAE 305 guides students through using Python, Pandas, and AI tools to analyze water quality data from the USGS. The lab is divided into three parts. In the first part, students work with a station database to extract unique site names and map their locations. The second part focuses on filtering and plotting test results from a larger dataset, allowing for the visualization of one or two water quality characteristics over time. In the final part, students build and deploy a Streamlit web app that lets users upload datasets, select contaminants, define value and date ranges, and view updated maps and trend plots. Throughout the lab, students are expected to use LLMs to help generate code and must document each AI prompt they use, along with the associated goal and model. Deliverables include a functioning app hosted on Streamlit, a GitHub repository containing the code, and a detailed lab report with prompt logs and app links.
 
 # Materials:
-Materials List for Lab 10 – Python and AI (BAE 305)
-Computer with Internet Access
+* Computer with Internet Access
 
-Required for running Python, accessing cloud environments, and deploying the app.
+* Required for running Python, accessing cloud environments, and deploying the app.
 
-Python IDE or Environment
+* Python IDE or Environment
 
-Recommended: Google Colab, Anaconda, or GitHub Codespaces.
+* Recommended: Google Colab, Anaconda, or GitHub Codespaces.
 
-Python Libraries
+* Python Libraries
 
-pandas – For data analysis and manipulation
+* pandas – For data analysis and manipulation
 
-matplotlib / seaborn / plotly – For plotting and visualization
+* matplotlib / seaborn / plotly – For plotting and visualization
 
-streamlit – For building and deploying the web app
+* streamlit – For building and deploying the web app
 
-geopandas / folium / pydeck (optional) – For mapping station locations
+* geopandas / folium / pydeck (optional) – For mapping station locations
 
-Additional libraries as needed (e.g., numpy, datetime)
+* Additional libraries as needed (e.g., numpy, datetime)
 
-Datasets (Downloaded from Canvas or USGS)
+* Datasets (Downloaded from Canvas or USGS)
 
-station.csv – Contains water quality station information
+* station.csv – Contains water quality station information
 
-narrowresult.csv – Contains water quality test results
+* narrowresult.csv – Contains water quality test results
 
-GitHub Account
+* GitHub Account
 
-For hosting the Streamlit app code and managing version control.
+* For hosting the Streamlit app code and managing version control.
 
-Streamlit Community Cloud Account
+* Streamlit Community Cloud Account
 
-For deploying and hosting the web application online.
+* For deploying and hosting the web application online.
 
-LLM AI Tool
+* LLM AI Tool
 
-Such as ChatGPT or another AI assistant to help generate and debug Python code.
+* Such as ChatGPT or another AI assistant to help generate and debug Python code.
 
-Web Browser
+* Web Browser
 
-To access GitHub, Streamlit, Google Colab, and test the deployed app.
+* To access GitHub, Streamlit, Google Colab, and test the deployed app.
 
-Text Editor (if needed)
+* Text Editor (if needed)
 
-To manually edit code files (e.g., Visual Studio Code, built-in GitHub editor).
+* To manually edit code files (e.g., Visual Studio Code, built-in GitHub editor).
 
-Lab Report Template
+* Lab Report Template
 
-To record prompts, goals, model names, GitHub repository links, and the Streamlit app URL.
+* To record prompts, goals, model names, GitHub repository links, and the Streamlit app URL.
 
 # Assembly Procedure:
 Assembly Procedure for Lab 10 – Python and AI (BAE 305)
