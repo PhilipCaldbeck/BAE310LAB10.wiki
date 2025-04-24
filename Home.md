@@ -1,30 +1,29 @@
-Laboratory 10: Python and AI
+# Laboratory 10: Python and AI
 
 By: Philip Caldbeck
 
 23 April 2025
 
-Summary:
+# Summary:
+
+# Materials:
+
+# Assembly Procedure:
+# Part 1:
 
 
-Materials:
+# Part 2:
 
-Assembly Procedure:
-Part 1:
+# Part 3:
 
+# Test Procedures:
 
-Part 2:
-
-Part 3:
-
-Test Procedures:
-
-Results:
-Part 1 -  Map It:
+# Results:
+# Part 1 -  Map It:
 
 Below you will find the prompts used to generate the code for Part 1:
 
-Prompt 1
+## Prompt 1
 Goal: Access a CSV in JupyterLab, filter for unique water quality site names, and map their locations.
 
 Model: ChatGPT (GPT-4)
@@ -38,18 +37,18 @@ all sites without repetition.
 database.
 can you write a code for this please, just leave the file name something universal that i can update in the code with my actual file name, which is station.csv"
 
-Prompt 2
+## Prompt 2
 
 Goal: Provide all CSV column headers from station.csv for reference in processing/filtering.
 
 Model: ChatGPT (GPT-4)
 
-Prompt: 
+## Prompt: 
 
 "the names of the headers in the csv file are the following:
 OrganizationIdentifier OrganizationFormalName MonitoringLocationIdentifier MonitoringLocationName MonitoringLocationTypeName MonitoringLocationDescriptionText HUCEightDigitCode DrainageAreaMeasure/MeasureValue DrainageAreaMeasure/MeasureUnitCode ContributingDrainageAreaMeasure/MeasureValue ContributingDrainageAreaMeasure/MeasureUnitCode LatitudeMeasure LongitudeMeasure SourceMapScaleNumeric HorizontalAccuracyMeasure/MeasureValue HorizontalAccuracyMeasure/MeasureUnitCode HorizontalCollectionMethodName HorizontalCoordinateReferenceSystemDatumName VerticalMeasure/MeasureValue VerticalMeasure/MeasureUnitCode VerticalAccuracyMeasure/MeasureValue VerticalAccuracyMeasure/MeasureUnitCode VerticalCollectionMethodName VerticalCoordinateReferenceSystemDatumName CountryCode StateCode CountyCode AquiferName LocalAqfrName FormationTypeText AquiferTypeName ConstructionDateText WellDepthMeasure/MeasureValue WellDepthMeasure/MeasureUnitCode WellHoleDepthMeasure/MeasureValue WellHoleDepthMeasure/MeasureUnitCode ProviderName"
 
-Prompt 3
+## Prompt 3
 
 Goal: Analyze and visualize water quality data from a CSV by filtering on a characteristic and plotting each site over time.
 
