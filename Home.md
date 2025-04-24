@@ -49,8 +49,6 @@ This lab involved using Python, Pandas, and AI tools to analyze water quality da
 
 # Assembly Procedure:
 
-This procedure outlines the step-by-step setup and execution of Lab 10. Follow each step carefully to complete the lab, build your app, and prepare your final submission.
-
 ### 1. Prepare Your Environment
 
 1.1. Ensure your computer has internet access.
