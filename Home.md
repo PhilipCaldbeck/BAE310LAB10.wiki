@@ -397,7 +397,7 @@ map_display
 
 
 
-Part 2 - What's Trending:
+# Part 2 - What's Trending:
 
 ## Prompt 1:
 
@@ -708,7 +708,7 @@ while True:
 
 
 
-Part 3 - Streamlit
+# Part 3 - Streamlit
 
 ## Prompt 1
 
