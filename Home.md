@@ -4,6 +4,8 @@ By: Philip Caldbeck
 
 23 April 2025
 
+Welcome to the BAE305-SP25-Lab8 wiki!
+
 # Summary:
 
 This lab involved using Python, Pandas, and AI tools to analyze water quality data from the USGS. The lab is divided into three parts. In the first part, students work with a station database to extract unique site names and map their locations. The second part focuses on filtering and plotting the test results from a larger dataset, allowing the user to visualize one or two water quality characteristics at the same time. In the third part, we built and deployed a Streamlit web app that lets users upload datasets, select contaminants, define value and date ranges, and view updated maps and trend plots. Throughout the lab, students are expected to use LLMs to help generate code and must document each AI prompt they use, along with the associated goal and model. Deliverables include a functioning app hosted on Streamlit, a GitHub repository containing the code, and a detailed lab report with prompt logs and app links.
