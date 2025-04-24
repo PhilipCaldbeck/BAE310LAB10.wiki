@@ -21,11 +21,11 @@ Lab 10 for BAE 305 guides students through using Python, Pandas, and AI tools to
 
 * streamlit
 
-* geopandas / folium / pydeck (optional)
+* geopandas / folium / pydeck
 
-* Additional libraries as needed (e.g., numpy, datetime)
+* Additional libraries as needed
 
-* Datasets (Downloaded from Canvas or USGS)
+* Datasets (Downloaded from Canvas)
 
 * station.csv – Contains water quality station information
 
@@ -33,14 +33,11 @@ Lab 10 for BAE 305 guides students through using Python, Pandas, and AI tools to
 
 * GitHub Account
 
-
-* Streamlit Community Cloud Account
+* Streamlit Account
 
 * LLM AI Tool
 
 * Web Browser
-
-* Text Editor (if needed)
 
 * Lab Report Template
 
