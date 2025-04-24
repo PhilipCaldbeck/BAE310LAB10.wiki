@@ -606,7 +606,7 @@ Prompt:
 I want to prompt the user for one or two characteristics and have the graph display them on the left and right y-axes, ensuring proper scaling and no overlap of data. How can I implement this functionality?
 
 
-# Final code for part 2a:
+## Final code for part 2a:
 
 ```
 import pandas as pd
@@ -877,7 +877,7 @@ Prompt:
 
 "FileNotFoundError: [Errno 2] No such file or directory: 'path_to_database1.csv'"
 
-# Final code for part 2b:
+## Final code for part 2b:
 
 ```
 
@@ -972,7 +972,7 @@ Upload the narrowresult.csv file when prompted within the app. Here is a link to
 
 (https://potential-space-happiness-v6r7p6j47j64cpqgp-8501.app.github.dev/)
 
-Conclusion:
+# Conclusion:
 
 In this lab, we had the opportunity to gain hands-on experience in using Python and AI tools to analyze and visualize water quality data. We worked with real datasets from the USGS, and learned how to sort and display meaningful information using the Pandas library and data visualization tools. With the help of ChatGPT, a large language model(LLM), we efficiently built Python functions for mapping station locations and plotting trends in contaminants over time. The ability to integrate AI assistance into the programming process not only streamlined development but also demonstrated how these technologies can enhance accuracy and problem-solving in environmental engineering.
 
